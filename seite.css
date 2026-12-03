@@ -1,0 +1,8 @@
+:root { color-scheme: light dark; }
+body { margin: 0; font: 17px/1.45 -apple-system, system-ui, sans-serif; background: Canvas; color: CanvasText; }
+main { max-width: 26rem; margin: 0 auto; padding: 3rem 1.25rem; }
+h1 { font-size: 1.4rem; margin: 0 0 .75rem; }
+.knopf, button { display: inline-block; font: inherit; font-weight: 600; padding: .8rem 1.3rem; border-radius: 999px; border: 1px solid GrayText; background: transparent; color: inherit; text-decoration: none; }
+.knopf { background: #0f6b5c; border-color: #0f6b5c; color: #fff; }
+.leise { opacity: .7; font-size: .9rem; }
+[hidden] { display: none; }
